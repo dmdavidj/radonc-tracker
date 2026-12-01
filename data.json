@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastUpdated": "2026-11-24T01:29:25.997Z",
+  "lastUpdated": "2026-12-01T04:26:36.984Z",
   "note": "baseline verified manually",
   "lastRun": {
-   "changed": 1,
+   "changed": 2,
    "failedGroups": 0
   }
  },
@@ -304,9 +304,9 @@
    "start": "2027-07-25",
    "end": "2027-07-28",
    "status": "confirmed",
-   "url": "https://www.aapm.org/meetings",
+   "url": "https://www.aapm.org/meetings/",
    "name": {
-    "ko": "제69회 연례학술대회 (AAPM 2027)",
+    "ko": "69차 연례회의(AAPM 2027)",
     "en": "69th Annual Meeting (AAPM 2027)"
    },
    "city": {
@@ -314,10 +314,17 @@
     "en": "Columbus"
    },
    "country": {
-    "ko": "미국 (오하이오)",
-    "en": "USA (Ohio)"
+    "ko": "미국",
+    "en": "United States"
    },
-   "venue": "Greater Columbus Convention Center"
+   "venue": {
+    "ko": "콜럼버스 대형 컨벤션 센터",
+    "en": "Greater Columbus Convention Center"
+   },
+   "note": {
+    "ko": "기존 2027-07-22에서 2027-07-28로 변경",
+    "en": "End date changed from 2027-07-22 to 2027-07-28"
+   }
   },
   {
    "soc": "AAPM",
@@ -1281,6 +1288,34 @@
    },
    "url": "https://miccai.org/upcoming-conferences/",
    "group": "INTL"
+  },
+  {
+   "soc": "KARP",
+   "name": {
+    "ko": "2026 춘계학술대회",
+    "en": "2026 Spring Conference"
+   },
+   "start": "2026-04-22",
+   "end": "2026-04-24",
+   "status": "confirmed",
+   "city": {
+    "ko": "평창",
+    "en": "Pyeongchang"
+   },
+   "country": {
+    "ko": "대한민국",
+    "en": "South Korea"
+   },
+   "venue": {
+    "ko": "미상",
+    "en": "Venue TBD"
+   },
+   "note": {
+    "ko": "공식발표된 개최 지역(평창) 및 월(4월 2026)에 기반한 날짜",
+    "en": "Dates inferred from official announcement of location and month"
+   },
+   "url": "https://karp.or.kr/",
+   "group": "KR"
   }
  ]
 }
